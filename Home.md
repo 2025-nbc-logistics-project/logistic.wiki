@@ -11,20 +11,17 @@
 * [[인프라 명세서]](https://github.com/2025-nbc-logistics-project/logistic/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%A4%EA%B3%84%EB%8F%84)
 
 ## 🎯 트러블 슈팅 
-### 설계 부문 
- - 모듈 분리
- - 
-### 개발 부문
- - 허브 간 이동 구현 시 Hub to Hub relay에 대한 아쉬운 점 (feat.Hub and Spoke 방식) 
- - 상품 업데이트 시 충돌 발생 (비관락 적용)
+1️⃣허브 간 이동 Hub to Hub relay 방식 구현 
+2️⃣상품 업데이트 시 충돌 발생 (비관락 적용)  
+3️⃣모듈 분리  
 
 
 
 ## 💬 협업 간 발생한 문제와 해결방안
-- 인증 인가에 대한 고려사항  
-- Company Context에 Product를 포함한 이유 
-- Order 애그리거트와 배송 상태 변화 
-- 정규화 전략 ?
+1️⃣ Order 애그리거트와 배송 상태 변화  
+2️⃣ 인증 인가에 대한 고려사항(임의)  
+3️⃣ 정규화 전략(임의)  
+4️⃣   
 
 
 
