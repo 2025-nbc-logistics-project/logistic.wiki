@@ -11,15 +11,15 @@
 * [[인프라 명세서]](https://github.com/2025-nbc-logistics-project/logistic/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%A4%EA%B3%84%EB%8F%84)
 
 ## 🎯 트러블 슈팅   
-1️⃣[주문과 배송의 바운디드 컨텍스트 분리 문제](https://github.com/2025-nbc-logistics-project/logistic/wiki/%ED%98%91%EC%97%85-%EA%B0%84-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%99%80-%ED%95%B4%EA%B2%B0%EB%B0%A9%EC%95%88#1%EF%B8%8F%E2%83%A3-%EC%A3%BC%EB%AC%B8%EA%B3%BC-%EB%B0%B0%EC%86%A1%EC%9D%98-%EB%B0%94%EC%9A%B4%EB%94%94%EB%93%9C-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%B6%84%EB%A6%AC-%EB%AC%B8%EC%A0%9C)        
-2️⃣상품 업데이트 시 충돌 발생 (비관락 적용)       
-3️⃣모듈 분리    
+1️⃣ 허브 이동 간 Hub to Hub Relay 방식 구현          
+2️⃣ 상품 업데이트 시 충돌 발생 (비관락 적용)       
+3️⃣ 모듈 분리    
 
 
 
 ## 💬 협업 간 발생한 문제와 해결방안
-1️⃣ 주문과 배송의 바운디드 컨텍스트 분리 문제
-2️⃣ 인증 인가에 대한 고려사항(임의)  
+1️⃣ [주문과 배송의 바운디드 컨텍스트 분리 문제](https://github.com/2025-nbc-logistics-project/logistic/wiki/%ED%98%91%EC%97%85-%EA%B0%84-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%99%80-%ED%95%B4%EA%B2%B0%EB%B0%A9%EC%95%88#1%EF%B8%8F%E2%83%A3-%EC%A3%BC%EB%AC%B8%EA%B3%BC-%EB%B0%B0%EC%86%A1%EC%9D%98-%EB%B0%94%EC%9A%B4%EB%94%94%EB%93%9C-%EC%BB%A8%ED%85%8D%EC%8A%A4%ED%8A%B8-%EB%B6%84%EB%A6%AC-%EB%AC%B8%EC%A0%9C)     
+2️⃣ 인증 인가에 대한 고려사항(임의)    
 3️⃣ 정규화 전략(임의)  
 4️⃣   
 
