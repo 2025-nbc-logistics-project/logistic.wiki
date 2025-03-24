@@ -18,7 +18,7 @@
 
 
 ## 💬 협업 간 발생한 문제와 해결방안
-1️⃣ [주문 애그리거트와 배송 상태 변화](https://github.com/2025-nbc-logistics-project/logistic/wiki/%ED%98%91%EC%97%85-%EA%B0%84-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%99%80-%ED%95%B4%EA%B2%B0%EB%B0%A9%EC%95%88#1%EF%B8%8F%E2%83%A3-%EC%A3%BC%EB%AC%B8-%EC%95%A0%EA%B7%B8%EB%A6%AC%EA%B1%B0%ED%8A%B8%EC%99%80-%EB%B0%B0%EC%86%A1-%EC%83%81%ED%83%9C-%EB%B3%80%ED%99%94-ddd-%EA%B8%B0%EB%B0%98-%EC%84%A4%EA%B3%84-%EA%B3%A0%EB%AF%BC)
+1️⃣ [주문 애그리거트와 배송 상태 변화](https://github.com/2025-nbc-logistics-project/logistic/wiki/%ED%98%91%EC%97%85-%EA%B0%84-%EB%B0%9C%EC%83%9D%ED%95%9C-%EB%AC%B8%EC%A0%9C%EC%99%80-%ED%95%B4%EA%B2%B0%EB%B0%A9%EC%95%88#1%EF%B8%8F%E2%83%A3-%EC%A3%BC%EB%AC%B8-%EC%95%A0%EA%B7%B8%EB%A6%AC%EA%B1%B0%ED%8A%B8%EC%99%80-%EB%B0%B0%EC%86%A1-%EC%83%81%ED%83%9C-%EB%B3%80%ED%99%94-ddd-%EA%B8%B0%EB%B0%98-%EC%84%A4%EA%B3%84-%EA%B3%A0%EB%AF%BC)   
 2️⃣ 인증 인가에 대한 고려사항(임의)  
 3️⃣ 정규화 전략(임의)  
 4️⃣   
