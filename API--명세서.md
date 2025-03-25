@@ -141,7 +141,7 @@
 | GET         | http://localhost:18087/api/v1/slack/search             | Slack 알림 검색 조회                              |
 | PATCH       | http://localhost:18087/api/v1/slack/{slackId}          | Slack 알림 삭제                                  |
 
-# 9. Delivery (Port: 18088 가정)
+# 9. Delivery (Port: 18088)
 
 | HTTP Method | URL                                                                                      | Description                                           |
 |-------------|------------------------------------------------------------------------------------------|-------------------------------------------------------|
