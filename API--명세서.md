@@ -1,5 +1,37 @@
 ## API 명세서
 
+### 서비스 엔드포인트
+
+| 도메인           | 포트   | 기본 URL                                   |
+|------------------|--------|--------------------------------------------|
+| API Gateway      | 18081  | http://localhost:18081                     |
+| Eureka           | 8761   | http://localhost:8761                      |
+| Auth             | 18082  | http://localhost:18082/api/v1/auth           |
+| User             | 18082  | http://localhost:18082/api/v1/users          |
+| DeliveryManager  | 18082  | http://localhost:18082/api/v1/users/delivery-managers |
+| Hub              | 18083  | http://localhost:18083/api/v1/hubs           |
+| Order            | 18084  | http://localhost:18084/api/v1/orders         |
+| Product          | 18085  | http://localhost:18085/api/v1/products       |
+| Company          | 18085  | http://localhost:18085/api/v1/companies      |
+| AI               | 18086  | http://localhost:18086/api/v1/ai             |
+| Slack            | 18087  | http://localhost:18087/api/v1/slack          |
+| Delivery         | 18088  | http://localhost:18088/api/v1/deliveries      |
+
+### 데이터베이스 정보
+
+| 도메인           | DB 명         | DB 사용자  | DB 포트 |
+|------------------|---------------|------------|---------|
+| User             | /db_user      | postgres   | 5432    |
+| DeliveryManager  | /db_deliverymgr | postgres | 5432    |
+| Hub              | /db_hub       | postgres   | 5432    |
+| Order            | /db_order     | postgres   | 5432    |
+| Product          | /db_product   | postgres   | 5432    |
+| Company          | /db_company   | postgres   | 5432    |
+| AI               | /db_ai        | postgres   | 5432    |
+| Slack            | /db_slack     | postgres   | 5432    |
+| Delivery         | /db_delivery  | postgres   | 5432    |
+
+
 # 1. API Gateway / Eureka
 
 | HTTP Method | URL                         | Description                                 |
