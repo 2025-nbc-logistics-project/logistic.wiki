@@ -11,7 +11,7 @@
 * [[인프라 명세서]](https://github.com/2025-nbc-logistics-project/logistic/wiki/%EC%9D%B8%ED%94%84%EB%9D%BC-%EC%84%A4%EA%B3%84%EB%8F%84)
 
 ## 🎯 트러블 슈팅   
-1️⃣ 허브 이동 간 Hub to Hub Relay 방식 구현          
+1️⃣ [허브 이동 간 Hub to Hub Relay 방식 구현 ](https://github.com/2025-nbc-logistics-project/logistic/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85#%ED%97%88%EB%B8%8C-%EA%B0%84-%EC%9D%B4%EB%8F%99-%EA%B5%AC%ED%98%84-%EB%A1%9C%EC%A7%81)           
 2️⃣ 상품 업데이트 시 충돌 발생 (비관락 적용)       
 3️⃣ 모듈 분리    
 
