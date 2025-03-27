@@ -14,15 +14,7 @@
 1️⃣ [허브 이동 간 Hub to Hub Relay 방식 구현 ](https://github.com/2025-nbc-logistics-project/logistic/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85#%ED%97%88%EB%B8%8C-%EA%B0%84-%EC%9D%B4%EB%8F%99-%EA%B5%AC%ED%98%84-%EB%A1%9C%EC%A7%81)           
 2️⃣ [동시성문제](https://github.com/2025-nbc-logistics-project/logistic/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85#%EC%A3%BC%EB%AC%B8%EC%8B%9C-%EB%8F%99%EC%8B%9C%EC%84%B1-%EB%AC%B8%EC%A0%9C)       
 3️⃣ [DDD 설계와 모듈 분리](https://github.com/2025-nbc-logistics-project/logistic/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85#ddd-%EC%84%A4%EA%B3%84%EC%99%80-%EB%AA%A8%EB%93%88-%EB%B6%84%EB%A6%AC)  
-
-
-
-## 💬 협업 간 발생한 문제와 해결방안
-1️⃣ 인증 인가에 대한 고려사항(임의)    
-2️⃣ 정규화 전략(임의)  
-3️⃣ 
-4️⃣   
-
+4️⃣ Redis 캐시 역직렬화 오류: Builder 패턴 객체와 Java 8 날짜 타입 처리 방법
 
 
 ## 🌱 팀 프로젝트를 진행하며 느낀 점
